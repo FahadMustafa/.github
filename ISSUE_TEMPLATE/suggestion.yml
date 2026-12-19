@@ -1,0 +1,15 @@
+name: Suggestion
+description: An idea for a new feature, page or language
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and who would it help?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: For new content, the sources it would draw on.

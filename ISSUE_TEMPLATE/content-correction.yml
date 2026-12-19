@@ -1,0 +1,31 @@
+name: Content correction
+description: Something on a page is wrong, unclear or badly translated
+labels: [content]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the text on the page and say what is wrong with it.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A reference that supports the correction, for example surah and ayah, a hadith collection with number and grade, or a scholarly work with a page or URL. Corrections without a source cannot be accepted.
+    validations:
+      required: true
